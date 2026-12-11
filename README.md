@@ -50,11 +50,24 @@ files locally, with nothing uploaded. Built in 24 hours at the Business Cup 2.0 
 TypeScript, Vite, Vitest; 147 unit tests and 99 headless-browser checks.
 </td>
 </tr>
+<tr>
+<td colspan="2" valign="top">
+<a href="https://github.com/Spunlit/chess-recap"><img alt="ChessRecap share card: Adolf Anderssen won, accuracy 84.5 to 77.2, who was better move by move with the key moves marked" src="https://raw.githubusercontent.com/Spunlit/chess-recap/main/docs/card.png"></a>
+
+**[ChessRecap](https://github.com/Spunlit/chess-recap)** · Telegram bot [@chessrecapbot](https://t.me/chessrecapbot), access on request
+
+A Telegram bot and Mini App that reviews chess games. Send a Chess.com or Lichess link or a PGN: in about ten seconds
+every move gets one of ten grades, a reason checked against the engine line (a piece left unprotected, a fork, a missed
+win, a mate) and a better move, plus a replay video and a share card. Node.js, Stockfish, grammY, SQLite, ffmpeg;
+Telegram login checked with HMAC, CI with secret scanning.
+</td>
+</tr>
 </table>
 
 ## Stack
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
@@ -62,6 +75,7 @@ TypeScript, Vite, Vitest; 147 unit tests and 99 headless-browser checks.
 ![Helm](https://img.shields.io/badge/Helm-0F1689?style=flat-square&logo=helm&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Telegram Bot API](https://img.shields.io/badge/Telegram%20Bot%20API-26A5E4?style=flat-square&logo=telegram&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 ![Windows Server](https://img.shields.io/badge/Windows%20Server-0078D4?style=flat-square&logo=windows&logoColor=white)
 ![VMware](https://img.shields.io/badge/VMware%20ESXi-607078?style=flat-square&logo=vmware&logoColor=white)
